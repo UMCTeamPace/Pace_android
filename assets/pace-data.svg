@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="365" viewBox="0 0 704 292" role="img" aria-labelledby="title desc">
+  <title id="title">홈과 일정 탭에서 일정을 불러오는 흐름</title>
+  <desc id="desc">일반 일정은 Android Calendar Provider, 경로 일정은 Pace 서버에서 읽습니다. Repository에서 Room에 두 종류의 일정을 저장합니다. ScheduleViewModel이 일정과 캘린더 설정을 조합해 홈과 일정 탭에 날짜별 목록을 제공합니다.</desc>
+  <rect width="704" height="292" rx="16" fill="#f5f5fb"/>
+  <g fill="none" stroke="#736e96" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 93v12q0 8 8 8h316q8 0 8-8V93M352 113v13m-5-5 5 5 5-5"/>
+    <path d="M352 184v30m-5-5 5 5 5-5"/>
+  </g>
+  <g stroke="#d6d4e5" stroke-width="1.3" fill="#fff">
+    <rect x="30" y="21" width="312" height="72" rx="12"/>
+    <rect x="362" y="21" width="312" height="72" rx="12"/>
+  </g>
+  <rect x="30" y="132" width="644" height="52" rx="12" fill="#221c50"/>
+  <rect x="30" y="220" width="644" height="51" rx="12" fill="#dae98b"/>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-weight="600" font-size="18" fill="#201b4c">
+    <text x="186" y="49" font-size="20" font-weight="700">일반 일정</text>
+    <text x="518" y="49" font-size="20" font-weight="700">경로 일정</text>
+    <g fill="#5c5878" font-weight="500">
+      <text x="186" y="76">Android Calendar Provider</text>
+      <text x="518" y="76">Pace 서버 API</text>
+    </g>
+    <text x="352" y="165" fill="#ffffff"><tspan fill="#d6e978">Repository</tspan><tspan dx="18">두 종류의 일정을 Room에 저장</tspan></text>
+    <text x="393" y="209" font-size="16" fill="#5c5878">Flow</text>
+    <text x="352" y="252"><tspan font-weight="700">ScheduleViewModel</tspan><tspan dx="18">날짜별로 묶어 홈과 일정 탭에 표시</tspan></text>
+  </g>
+</svg>

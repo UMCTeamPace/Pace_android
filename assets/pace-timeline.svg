@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 704 152" role="img" aria-labelledby="title desc">
+  <title id="title">오후 8시 공연에 가는 날</title>
+  <desc id="desc">19시 알림 후 15분 동안 준비하고, 19시 15분에 출발합니다. 35분을 이동하면 공연 시작 10분 전인 19시 50분에 도착할 예정입니다.</desc>
+  <rect width="704" height="152" rx="16" fill="#1b1646"/>
+  <path d="M74 80H630" stroke="#827dab" stroke-width="4" stroke-linecap="round"/>
+  <path d="M213 80H537" stroke="#cadd64" stroke-width="5"/>
+  <g stroke="#1b1646" stroke-width="4" fill="#fff">
+    <circle cx="74" cy="80" r="9"/>
+    <circle cx="213" cy="80" r="10" fill="#cadd64"/>
+    <circle cx="537" cy="80" r="10" fill="#cadd64"/>
+    <circle cx="630" cy="80" r="9"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+    <g font-size="26" font-weight="700" fill="#ffffff">
+      <text x="74" y="49">19:00</text>
+      <text x="213" y="49" fill="#d5e978">19:15</text>
+      <text x="537" y="49" fill="#d5e978">19:50</text>
+      <text x="630" y="49">20:00</text>
+    </g>
+    <rect x="318" y="62" width="114" height="36" rx="18" fill="#cadd64"/>
+    <text x="375" y="86" font-size="18" font-weight="700" fill="#1b1646">이동 35분</text>
+    <g font-size="18" font-weight="600" fill="#f3f2ff">
+      <text x="74" y="124">출발 알림</text>
+      <text x="213" y="124">출발</text>
+      <text x="537" y="124">도착 예정</text>
+      <text x="630" y="124">공연 시작</text>
+    </g>
+  </g>
+</svg>
